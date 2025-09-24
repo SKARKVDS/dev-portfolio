@@ -39,7 +39,7 @@ Application web complète permettant aux utilisateurs de publier, rechercher et 
 - Authentification sécurisée avec JWT  
 - Middleware de validation (Joi, express-validator, etc.)  
 - Mesures de sécurité (CORS, rate limiting)  
-#![lien git]: [https://github.com/SKARKVDS/Pet-Connect-Front-Deploy](https://github.com/SKARKVDS/Pet-Connect-Back-Deploy)
+#![lien git]: [https://github.com/SKARKVDS/Pet-Connect-Back-Deploy](https://github.com/SKARKVDS/Pet-Connect-Back-Deploy)
 
 ---
 

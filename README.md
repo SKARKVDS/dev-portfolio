@@ -43,6 +43,7 @@ Application web complète permettant aux utilisateurs de publier, rechercher et 
 
 
 # Puroguramu
+*(Projet académique collaboratif avec un autre étudiant)*  
 
 Plateforme éducative (ASP.NET Core/Razor Pages) : leçons + exercices liés, création côté professeur, suivi des progrès et tests automatisés.
 Squelette d’application modulaire **.NET** prêt pour la prod : séparation Domain/Infrastructure/App, **tests**, **CI** et **Docker**.  

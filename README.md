@@ -30,6 +30,7 @@ Application web complète permettant aux utilisateurs de publier, rechercher et 
 - Axios (requêtes HTTP)  
 - Bibliothèque UI pour les composants graphiques (par ex. Vuetify, BootstrapVue, etc.)  
 - Interface responsive (adaptée aux mobiles et tablettes)  
+#![lien git]: [https://github.com/SKARKVDS/Pet-Connect-Front-Deploy](https://github.com/SKARKVDS/Pet-Connect-Front-Deploy)
 
 ### Backend
 - Node.js avec Express  
@@ -38,12 +39,14 @@ Application web complète permettant aux utilisateurs de publier, rechercher et 
 - Authentification sécurisée avec JWT  
 - Middleware de validation (Joi, express-validator, etc.)  
 - Mesures de sécurité (CORS, rate limiting)  
+#![lien git]: [https://github.com/SKARKVDS/Pet-Connect-Front-Deploy](https://github.com/SKARKVDS/Pet-Connect-Back-Deploy)
 
 ---
 
 
 # Puroguramu
 *(Projet académique collaboratif avec un autre étudiant)*  
+#![lien git]: [https://github.com/SKARKVDS/puroguramu](https://github.com/SKARKVDS/puroguramu)
 
 Plateforme éducative (ASP.NET Core/Razor Pages) : leçons + exercices liés, création côté professeur, suivi des progrès et tests automatisés.
 Squelette d’application modulaire **.NET** prêt pour la prod : séparation Domain/Infrastructure/App, **tests**, **CI** et **Docker**.  
@@ -94,7 +97,7 @@ Squelette d’application modulaire **.NET** prêt pour la prod : séparation Do
 *(Projet académique solo)*
 
 # Stas.Thermometer (Java / Gradle)
-
+#![lien git]: [https://github.com/SKARKVDS/stas.thermometer](https://github.com/SKARKVDS/stas.thermometer)
 Génération et persistance de mesures de Températures/Humidités via une base de données hébergé à l'école.
 
 ## Architecture
@@ -107,7 +110,7 @@ Génération et persistance de mesures de Températures/Humidités via une base 
 
 
 # Stas.Monitor (C# / Avalonia)
-
+#![lien git]: [https://github.com/SKARKVDS/stas.monitor](https://github.com/SKARKVDS/stas.monitor).
 Application desktop consommant le flux du backend stocké en base de donnée pour afficher
 les mesures de température/humidité en **temps réel** avec **alertes** (seuils haut/bas via des couleurs).
 
